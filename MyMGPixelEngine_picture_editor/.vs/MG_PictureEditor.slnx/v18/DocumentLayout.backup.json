@@ -3,8 +3,12 @@
   "WorkspaceRootPath": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\pixeleditor\\editorscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:pixeleditor\\editorscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\ui\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:ui\\button.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 151,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -23,25 +27,34 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            }
-          ]
-        },
-        {
-          "DockedWidth": 249,
-          "SelectedChildIndex": 0,
-          "Children": [
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "EditorScene.cs",
-              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\PixelEditor\\EditorScene.cs",
-              "RelativeDocumentMoniker": "PixelEditor\\EditorScene.cs",
-              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\PixelEditor\\EditorScene.cs",
-              "RelativeToolTip": "PixelEditor\\EditorScene.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAMBAwC4AAAA+AAAAAAAAAA==",
+              "Title": "Button.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\ui\\Button.cs",
+              "RelativeDocumentMoniker": "ui\\Button.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\ui\\Button.cs",
+              "RelativeToolTip": "ui\\Button.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAMBAwFwAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-02T13:49:14.201Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-08T11:37:58.181Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrameBuffer.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\FrameBuffer.cs",
+              "RelativeDocumentMoniker": "FrameBuffer.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\FrameBuffer.cs",
+              "RelativeToolTip": "FrameBuffer.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAMwGcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T11:35:57.072Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
