@@ -1,7 +1,16 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 120,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -18,6 +27,34 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Colors.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\Colors.cs",
+              "RelativeDocumentMoniker": "Core\\Colors.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\Colors.cs",
+              "RelativeToolTip": "Core\\Colors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:15:58.959Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrameBuffer.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\FrameBuffer.cs",
+              "RelativeDocumentMoniker": "Core\\FrameBuffer.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\FrameBuffer.cs",
+              "RelativeToolTip": "Core\\FrameBuffer.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwHEAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:49:02.313Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }

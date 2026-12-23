@@ -223,6 +223,6 @@ internal class Textbox
     public void AddToFramebuffer(ref FrameBuffer frameBuffer)
     {
         PixelMap tmpPm = new PixelMap(_width, _height, _pixelsButton);
-        frameBuffer.addPicture(_position_x, _position_y, tmpPm);
+        frameBuffer.AddPicture(_position_x, _position_y, tmpPm);
     }
 }

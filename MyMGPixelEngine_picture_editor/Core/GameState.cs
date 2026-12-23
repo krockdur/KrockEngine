@@ -9,9 +9,9 @@ internal static class GameState
         get => _isPlaying;
         set
         {
-            if (value == true)
+            _isPlaying = value;
+            if (value)
             {
-                _isPlaying = true;
                 _isWritingTextBox = false;
             }
         }
@@ -22,10 +22,10 @@ internal static class GameState
         get => _isWritingTextBox;
         set
         {
-            if (value == true)
+            _isWritingTextBox = value;
+            if (value)
             {
                 _isPlaying = false;
-                _isWritingTextBox = true;
             }
         }
     }

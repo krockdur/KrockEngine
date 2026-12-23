@@ -77,7 +77,7 @@ internal class Sprite
 
                 if (destX >= 0 && destX < Config.WINDOW_WIDTH && destY >= 0 && destY < Config.WINDOW_HEIGHT)
                 {
-                    frameBuffer.SetPixel(destX, destY, _pixelmap.getPicture()[y, x]);
+                    frameBuffer.SetPixel(destX, destY, _pixelmap.GetPicture()[y, x]);
                 }
             }
         }

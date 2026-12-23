@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
-
+//test
 namespace MyMGPixelEngine;
 
 internal class FrameBuffer
@@ -15,6 +15,11 @@ internal class FrameBuffer
     /// Stores the framebuffer pixel data.
     /// </summary>
     private readonly int[] _framebuffer;
+
+    /// <summary>
+    /// Stores the pixel colors for the frame.
+    /// </summary>
+    private Color[] _pixels;
 
 
     /// <summary>
@@ -53,6 +58,7 @@ internal class FrameBuffer
         Height = height;
 
         _framebuffer = new int[width * height];
+        _pixels = new Color[_framebuffer.Length];
 
         texture = new Texture2D(graphicsDevice, width, height);
     }
@@ -91,6 +97,9 @@ internal class FrameBuffer
     /// <returns>The pixel value at the specified coordinates.</returns>
     public int GetPixel(int x, int y)
     {
+        if (x < 0 || y < 0 || x >= Width || y >= Height)
+            return 0;
+
         return _framebuffer[y * Width + x];
     }
 
@@ -102,7 +111,7 @@ internal class FrameBuffer
     /// <param name="positionX">The horizontal position of the pixel map's top-left corner.</param>
     /// <param name="positionY">The vertical position of the pixel map's top-left corner.</param>
     /// <param name="picture">The pixel map to copy onto the framebuffer.</param>
-    public void addPicture(int positionX, int positionY, PixelMap picture)
+    public void AddPicture(int positionX, int positionY, PixelMap picture)
     {
         for (int y = 0; y < picture.Height; y++)
         {
@@ -113,11 +122,11 @@ internal class FrameBuffer
 
                 if (destX >= 0 && destX < Width && destY >= 0 && destY < Height)
                 {
-                    _framebuffer[destY * Width + destX] = picture.getPicture()[y, x];
+                    _framebuffer[destY * Width + destX] = picture.GetPicture()[y, x];
                 }
                 else
                 {
-                    Debug.WriteLine("dring");
+                    //Debug.WriteLine("dring");
                 }
             }
         }
@@ -129,7 +138,8 @@ internal class FrameBuffer
     /// </summary>
     public void Upload()
     {
-        texture.SetData(BufferToPixels(_framebuffer));
+        BufferToPixels();
+        texture.SetData(_pixels);
     }
 
   
@@ -138,14 +148,12 @@ internal class FrameBuffer
     /// </summary>
     /// <param name="mapbuffer">The array of color indices to convert.</param>
     /// <returns>An array containing the colors corresponding to the supplied indices.</returns>
-    public Color[] BufferToPixels(int[] mapbuffer)
+    public void BufferToPixels()
     {
-        Color[] pixels = new Color[mapbuffer.Length];
-        for (int i = 0; i < mapbuffer.Length; i++)
+        for (int i = 0; i < _framebuffer.Length; i++)
         {
-            pixels[i] = ColorList.GetColorByIndex(mapbuffer[i]);
+            _pixels[i] = ColorList.GetColorByIndex(_framebuffer[i]);
         }
-        return pixels;
     }
 
 }

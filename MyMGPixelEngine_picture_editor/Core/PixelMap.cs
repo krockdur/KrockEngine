@@ -6,7 +6,9 @@ namespace MyMGPixelEngine;
 // Classe représentant une carte de pixels
 internal class PixelMap
 {
-    // Tableau bidimensionnel contenant les pixels de l'image
+    /// <summary>
+    /// Stores the pixel data in a two-dimensional integer array.
+    /// </summary>
     private int[,] picture;
 
     public int Width { get; set; }
@@ -33,35 +35,12 @@ internal class PixelMap
         SetPictureFromFile(path);
     }
 
-    public void SetPictureFromFile_old(string path)
-    {
-        using (StreamReader reader = new StreamReader(path))
-        {
-            // Lecture de la largeur et de la hauteur de l'image
-            Width = int.Parse(reader.ReadLine());
-            Height = int.Parse(reader.ReadLine());
-
-            // Initialisation du tableau de pixels avec la hauteur et la largeur lues
-            this.picture = new int[Height, Width];
-            int j = 0;
-            while (reader.Peek() >= 0)
-            {
-                string line = reader.ReadLine();
-                for (int i = 0; i < Width; i++)
-                {
-                    // Affectation de la valeur du pixel à partir du fichier
-                    this.picture[j, i] = int.Parse(line[i].ToString());
-                }
-                j++;
-                // Arrêt de la lecture si on a atteint la hauteur de l'image
-                if (j == Height)
-                {
-                    break;
-                }
-            }
-        }
-    }
-
+    /// <summary>
+    /// Loads picture dimensions and pixel data from a text file.
+    /// </summary>
+    /// <remarks>The file must contain the width and height on separate lines, followed by one line of integer
+    /// pixel values per row.</remarks>
+    /// <param name="path">The path to the text file containing the picture data.</param>
     public void SetPictureFromFile(string path)
     {
         using (StreamReader reader = new StreamReader(path))
@@ -100,7 +79,11 @@ internal class PixelMap
     }
 
 
-    public void save(string path)
+    /// <summary>
+    /// Saves the image dimensions and pixel data to a text file.
+    /// </summary>
+    /// <param name="path">The path of the file to save.</param>
+    public void Save(string path)
     {
         using (StreamWriter writer = new StreamWriter(path))
         {
@@ -125,7 +108,7 @@ internal class PixelMap
 
 
     // Méthode pour récupérer le tableau de pixels
-    public int[,] getPicture()
+    public int[,] GetPicture()
     {
         return picture;
     }

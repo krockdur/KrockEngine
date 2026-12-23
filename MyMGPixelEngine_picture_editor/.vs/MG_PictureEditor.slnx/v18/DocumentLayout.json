@@ -3,8 +3,20 @@
   "WorkspaceRootPath": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\pixeleditor\\scenes\\editorscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:pixeleditor\\scenes\\editorscene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\pixelmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\pixelmap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\gamestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\framebuffer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|d:\\dev\\krockengine\\mymgpixelengine_picture_editor\\core\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C70F8F9-E9B9-58F8-DDD7-76918CF69C06}|MG_PictureEditor.csproj|solutionrelative:core\\colors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,22 +26,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 120,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "EditorScene.cs",
-              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\PixelEditor\\Scenes\\EditorScene.cs",
-              "RelativeDocumentMoniker": "PixelEditor\\Scenes\\EditorScene.cs",
-              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\PixelEditor\\Scenes\\EditorScene.cs",
-              "RelativeToolTip": "PixelEditor\\Scenes\\EditorScene.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAAwBkAAAAjAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T08:16:54.389Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
@@ -37,6 +35,62 @@
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PixelMap.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\PixelMap.cs",
+              "RelativeDocumentMoniker": "Core\\PixelMap.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\PixelMap.cs",
+              "RelativeToolTip": "Core\\PixelMap.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAAACYAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:39:00.458Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameState.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\GameState.cs",
+              "RelativeDocumentMoniker": "Core\\GameState.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\GameState.cs",
+              "RelativeToolTip": "Core\\GameState.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwBYAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T14:37:31.928Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Colors.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\Colors.cs",
+              "RelativeDocumentMoniker": "Core\\Colors.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\Colors.cs",
+              "RelativeToolTip": "Core\\Colors.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwEIAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T13:15:58.959Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FrameBuffer.cs",
+              "DocumentMoniker": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\FrameBuffer.cs",
+              "RelativeDocumentMoniker": "Core\\FrameBuffer.cs",
+              "ToolTip": "D:\\DEV\\KrockEngine\\MyMGPixelEngine_picture_editor\\Core\\FrameBuffer.cs",
+              "RelativeToolTip": "Core\\FrameBuffer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T12:49:02.313Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
