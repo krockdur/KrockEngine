@@ -24,6 +24,7 @@ internal class EditorScene : Scene
     private const int EDITOR_COLOR_SURFACE = 1;
     private int _backgroundColor = ColorList.White;
     private int _nbPixelsXY; // Nombre de pixels de l'image en X et Y
+
     public override void Initialize(object payload = null)
     {
         // Traitement du payload
